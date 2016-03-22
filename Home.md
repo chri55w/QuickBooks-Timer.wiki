@@ -1,1 +1,6 @@
-Welcome to the QuickBooks-Timer wiki!
+## Welcome to the QuickBooks-Timer wiki!
+
+***
+
+## Quick Navigation
+[Guides](../Guides)
