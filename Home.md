@@ -3,4 +3,4 @@
 ***
 
 ## Quick Navigation
-[Guides](../Guides)
+[Guides](Guides/)
